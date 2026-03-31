@@ -1,0 +1,9 @@
+Case Study: UPI Fraud via Fake Online Hardware Marketplaces
+
+What the crime is: UPI (Unified Payments Interface) fraud occurs when scammers socially engineer victims into transferring money or revealing their UPI PIN under false pretenses.
+
+Step-by-step execution: In this scenario, a college student is targeted while looking for a second-hand PC gaming GPU on a local peer-to-peer online marketplace. The scammer lists a high-end graphics card at an unbelievably low price. When the student contacts the seller, the scammer acts professional but insists on a small 'advance booking amount' via UPI to reserve the item. The scammer sends a QR code or a payment request link. Once the student enters their UPI PIN to complete the 'booking', the money is deducted. The scammer then claims the payment failed on their end and sends a 'refund link'. This refund link is actually another payment request. If the panicked student enters their PIN again, expecting a refund, double the money is stolen.
+
+Who is targeted: College students and young adults looking for deals on electronics, game keys, or tech hardware online.
+
+Consequences: The victim loses their money immediately, as UPI transfers are instantaneous and very difficult to reverse. It also leads to severe stress, loss of trust in digital payments, and potential compromise of their linked bank account details. For a student on a tight budget, this financial loss can be devastating.
